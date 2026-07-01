@@ -6,7 +6,7 @@ import numpy as np
 app = Flask(__name__)
 
 # Load the saved Random Forest model
-with open('car-price-prediction-app-main\car_price_model.pkl', 'rb') as file:
+with open('car_price_model.pkl', 'rb') as file:
     model = pickle.load(file)
 
 @app.route('/')
